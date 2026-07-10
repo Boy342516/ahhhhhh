@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal website — portfolio, work, and writing." />
+  <title>Your Name — Personal Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Marble noise / veining overlay -->
+  <div class="marble-overlay" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo">
+        <span class="nav__logo-mark">✦</span>
+        <span class="nav__logo-text">Your Name</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__marble"></div>
+    <div class="hero__content">
+      <p class="eyebrow">Portfolio · Est. 2026</p>
+      <h1 class="hero__title">
+        <span class="hero__line">Crafted in</span>
+        <span class="hero__line hero__line--italic">marble &amp; code.</span>
+      </h1>
+      <p class="hero__sub">
+        I'm <strong>Your Name</strong> — a designer &amp; developer building
+        quiet, considered software with a sense for materials, weight, and
+        light.
+      </p>
+      <div class="hero__cta">
+        <a href="#work" class="btn btn--primary">View Work</a>
+        <a href="#contact" class="btn btn--ghost">Say Hello</a>
+      </div>
+      <div class="hero__meta">
+        <div><span>Based in</span><strong>Somewhere, Earth</strong></div>
+        <div><span>Available</span><strong>Q2 2026 →</strong></div>
+        <div><span>Focus</span><strong>Product · Web · Brand</strong></div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Design</span><span>✦</span>
+      <span>Development</span><span>✦</span>
+      <span>Typography</span><span>✦</span>
+      <span>Systems</span><span>✦</span>
+      <span>Craft</span><span>✦</span>
+      <span>Design</span><span>✦</span>
+      <span>Development</span><span>✦</span>
+      <span>Typography</span><span>✦</span>
+      <span>Systems</span><span>✦</span>
+      <span>Craft</span><span>✦</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="section__head">
+      <p class="eyebrow">01 — About</p>
+      <h2 class="section__title">A short <em>introduction.</em></h2>
+    </div>
+    <div class="about__grid">
+      <div class="about__portrait">
+        <div class="about__portrait-frame">
+          <div class="about__portrait-inner">
+            <span>Your Portrait</span>
+          </div>
+        </div>
+        <p class="about__caption">Studio, morning light — 2026</p>
+      </div>
+      <div class="about__body">
+        <p class="lead">
+          I make things for the web. My practice sits between design and
+          engineering — I care about the quiet parts: the rhythm of a
+          paragraph, the weight of a button, the way a page settles when
+          the fonts finally load.
+        </p>
+        <p>
+          For the past several years I've worked with founders, small
+          teams, and independent studios shipping products where taste
+          matters. I lead work across identity, product interface, and
+          front-end engineering, and I'm happiest when all three are in
+          the same room.
+        </p>
+        <p>
+          Outside of client work I write, cook slowly, and collect old
+          typography specimens.
+        </p>
+
+        <div class="about__facts">
+          <div>
+            <span class="about__fact-num">08</span>
+            <span class="about__fact-label">Years shipping</span>
+          </div>
+          <div>
+            <span class="about__fact-num">42</span>
+            <span class="about__fact-label">Projects delivered</span>
+          </div>
+          <div>
+            <span class="about__fact-num">11</span>
+            <span class="about__fact-label">Countries visited</span>
+          </div>
+          <div>
+            <span class="about__fact-num">∞</span>
+            <span class="about__fact-label">Cups of espresso</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section work" id="work">
+    <div class="section__head">
+      <p class="eyebrow">02 — Selected Work</p>
+      <h2 class="section__title">Things I've <em>made.</em></h2>
+    </div>
+
+    <div class="work__list">
+      <article class="work__item">
+        <div class="work__num">01</div>
+        <div class="work__meta">
+          <p class="work__year">2026</p>
+          <h3 class="work__title">Atlas Studio</h3>
+          <p class="work__desc">
+            Identity and marketing site for an architecture practice
+            working in stone and timber.
+          </p>
+          <ul class="work__tags">
+            <li>Brand</li><li>Web</li><li>Type</li>
+          </ul>
+        </div>
+        <div class="work__thumb work__thumb--a"></div>
+      </article>
+
+      <article class="work__item">
+        <div class="work__num">02</div>
+        <div class="work__meta">
+          <p class="work__year">2025</p>
+          <h3 class="work__title">Column Journal</h3>
+          <p class="work__desc">
+            A quarterly essay publication — CMS, subscription
+            infrastructure, and a considered reading experience.
+          </p>
+          <ul class="work__tags">
+            <li>Product</li><li>Editorial</li><li>Payments</li>
+          </ul>
+        </div>
+        <div class="work__thumb work__thumb--b"></div>
+      </article>
+
+      <article class="work__item">
+        <div class="work__num">03</div>
+        <div class="work__meta">
+          <p class="work__year">2025</p>
+          <h3 class="work__title">Quartz OS</h3>
+          <p class="work__desc">
+            Internal tools suite for a mid-sized studio. Bookings,
+            invoicing, and a component library used across five apps.
+          </p>
+          <ul class="work__tags">
+            <li>Product</li><li>Systems</li><li>Front-end</li>
+          </ul>
+        </div>
+        <div class="work__thumb work__thumb--c"></div>
+      </article>
+
+      <article class="work__item">
+        <div class="work__num">04</div>
+        <div class="work__meta">
+          <p class="work__year">2024</p>
+          <h3 class="work__title">Marble &amp; Moss</h3>
+          <p class="work__desc">
+            E-commerce for a natural-materials homeware brand. Slow,
+            catalog-first, tactile.
+          </p>
+          <ul class="work__tags">
+            <li>E-commerce</li><li>Brand</li><li>Web</li>
+          </ul>
+        </div>
+        <div class="work__thumb work__thumb--d"></div>
+      </article>
+
+      <article class="work__item">
+        <div class="work__num">05</div>
+        <div class="work__meta">
+          <p class="work__year">2024</p>
+          <h3 class="work__title">Vellum</h3>
+          <p class="work__desc">
+            A quiet writing app for long-form work. Cross-platform,
+            Markdown-native, distraction-averse.
+          </p>
+          <ul class="work__tags">
+            <li>Product</li><li>Design</li><li>Engineering</li>
+          </ul>
+        </div>
+        <div class="work__thumb work__thumb--e"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process">
+    <div class="section__head">
+      <p class="eyebrow">03 — Process</p>
+      <h2 class="section__title">How I <em>work.</em></h2>
+    </div>
+    <div class="process__grid">
+      <div class="process__card">
+        <div class="process__num">i.</div>
+        <h3>Listen</h3>
+        <p>
+          Every project begins with a slow read of the problem. I ask
+          more than I answer for the first week.
+        </p>
+      </div>
+      <div class="process__card">
+        <div class="process__num">ii.</div>
+        <h3>Sketch</h3>
+        <p>
+          Ideas on paper before pixels. Rough, ugly, cheap. It's the
+          only way to test a hundred directions.
+        </p>
+      </div>
+      <div class="process__card">
+        <div class="process__num">iii.</div>
+        <h3>Build</h3>
+        <p>
+          Design and code together, in the browser, at real fidelity.
+          No hand-offs, no dead artifacts.
+        </p>
+      </div>
+      <div class="process__card">
+        <div class="process__num">iv.</div>
+        <h3>Refine</h3>
+        <p>
+          Polish is compounding interest. The last 10% is where the
+          work actually lives.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WRITING -->
+  <section class="section writing" id="writing">
+    <div class="section__head">
+      <p class="eyebrow">04 — Writing</p>
+      <h2 class="section__title">Notes &amp; <em>essays.</em></h2>
+    </div>
+    <div class="writing__list">
+      <a href="#" class="writing__item">
+        <span class="writing__date">Mar 2026</span>
+        <h3 class="writing__title">On the weight of a button</h3>
+        <p class="writing__excerpt">
+          A small meditation on why the smallest interactions carry the
+          most meaning in a product.
+        </p>
+        <span class="writing__arrow">→</span>
+      </a>
+      <a href="#" class="writing__item">
+        <span class="writing__date">Feb 2026</span>
+        <h3 class="writing__title">Materials in software</h3>
+        <p class="writing__excerpt">
+          What working with wood taught me about designing for the web.
+        </p>
+        <span class="writing__arrow">→</span>
+      </a>
+      <a href="#" class="writing__item">
+        <span class="writing__date">Jan 2026</span>
+        <h3 class="writing__title">Against the infinite scroll</h3>
+        <p class="writing__excerpt">
+          A defense of pagination, chapters, and endings.
+        </p>
+        <span class="writing__arrow">→</span>
+      </a>
+      <a href="#" class="writing__item">
+        <span class="writing__date">Dec 2025</span>
+        <h3 class="writing__title">A year of shipping slowly</h3>
+        <p class="writing__excerpt">
+          What five careful projects taught me that fifty fast ones
+          could not.
+        </p>
+        <span class="writing__arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote">
+    <div class="quote__marble"></div>
+    <blockquote>
+      <p>
+        &ldquo;The stone that was rejected by the builders has become
+        the cornerstone.&rdquo;
+      </p>
+      <cite>— an old and useful line</cite>
+    </blockquote>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact__inner">
+      <p class="eyebrow">05 — Contact</p>
+      <h2 class="contact__title">
+        Let's build something <em>lasting.</em>
+      </h2>
+      <p class="contact__sub">
+        I take on a small number of engagements each quarter. If your
+        project needs care, time, and attention — I'd like to hear about
+        it.
+      </p>
+      <a href="mailto:hello@yourname.com" class="contact__email">
+        hello@yourname.com
+      </a>
+      <div class="contact__socials">
+        <a href="#">Twitter</a>
+        <span>·</span>
+        <a href="#">GitHub</a>
+        <span>·</span>
+        <a href="#">LinkedIn</a>
+        <span>·</span>
+        <a href="#">Are.na</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <p class="footer__logo">✦ Your Name</p>
+        <p class="footer__note">
+          Designed &amp; built with care in 2026. Cut from a single
+          slab of HTML.
+        </p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Elsewhere</p>
+        <ul>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Read.cv</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Colophon</p>
+        <ul>
+          <li>Cormorant Garamond</li>
+          <li>Inter</li>
+          <li>Hand-written HTML &amp; CSS</li>
+          <li>No frameworks harmed</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <p class="footer__label">Contact</p>
+        <ul>
+          <li><a href="mailto:hello@yourname.com">hello@yourname.com</a></li>
+          <li>+00 000 000 000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© 2026 Your Name. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
